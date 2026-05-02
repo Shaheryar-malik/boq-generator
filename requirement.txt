@@ -1,0 +1,2 @@
+# backend // fastapi dev main.py
+frontend // new terminal cd frontend // npm run dev
